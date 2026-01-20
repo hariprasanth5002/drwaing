@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/drwaing/static/css/main.fba77d80.css",
+    "main.js": "/drwaing/static/js/main.0a2d02eb.js",
+    "static/js/453.bd3d410c.chunk.js": "/drwaing/static/js/453.bd3d410c.chunk.js",
+    "index.html": "/drwaing/index.html",
+    "main.fba77d80.css.map": "/drwaing/static/css/main.fba77d80.css.map",
+    "main.0a2d02eb.js.map": "/drwaing/static/js/main.0a2d02eb.js.map",
+    "453.bd3d410c.chunk.js.map": "/drwaing/static/js/453.bd3d410c.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.fba77d80.css",
+    "static/js/main.0a2d02eb.js"
+  ]
+}
